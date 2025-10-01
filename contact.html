@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>炎の味焼肉 - お問い合わせ</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="img/fire_1f525.png">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <a href="index.html" class="logo">炎の味焼肉</a>
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="index.html">ホーム</a></li>
+                    <li><a href="menu.html">メニュー</a></li>
+                    <li><a href="about.html">私たちについて</a></li>
+                    <li><a href="contact.html">お問い合わせ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="page-header bg-dark-brown">
+            <div class="container">
+                <h1 class="page-title">お問い合わせ・ご予約</h1>
+            </div>
+        </section>
+
+        <section class="section contact-info-section">
+            <div class="container contact-grid">
+                <div class="contact-details-card shadow-effect rounded-corners">
+                    <h2 class="section-heading-small">店舗情報</h2>
+                    <p><strong>住所:</strong> 仮想京都焼肉通り123番地</p>
+                    <p>焼肉区、京都府、日本</p>
+                    <p><strong>電話番号:</strong> (075) 1234-5678</p>
+                    <p><strong>メールアドレス:</strong> info@yakuniku-en.com</p>
+                    <p><strong>営業時間:</strong></p>
+                    <ul class="hours-list">
+                        <li>月〜金: 17:00 - 23:00</li>
+                        <li>土日祝: 12:00 - 15:00 (ランチ), 17:00 - 23:00 (ディナー)</li>
+                    </ul>
+                    <div class="map-placeholder shadow-effect rounded-corners">
+                        <img src="img/dianpu.jpg" alt="仮想店舗地図" class="responsive-image rounded-corners">
+                    </div>
+                </div>
+
+                <div class="reservation-form-card shadow-effect rounded-corners">
+                    <h2 class="section-heading-small">ご予約フォーム</h2>
+                    <p>下記フォームにご記入の上、送信してください。後ほど担当者よりご連絡いたします。</p>
+                    <form class="reservation-form">
+                        <div class="form-group">
+                            <label for="name">お名前:</label>
+                            <input type="text" id="name" name="name" required placeholder="例: 山田 太郎">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">電話番号:</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="例: 090-1234-5678">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">メールアドレス:</label>
+                            <input type="email" id="email" name="email" placeholder="例: example@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="date">ご希望日:</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="time">ご希望時間:</label>
+                            <input type="time" id="time" name="time" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">人数:</label>
+                            <input type="number" id="guests" name="guests" min="1" required placeholder="例: 2">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">ご要望・メッセージ (任意):</label>
+                            <textarea id="message" name="message" rows="5" placeholder="アレルギーや特別なご要望などございましたらご記入ください。"></textarea>
+                        </div>
+                        <button type="submit" class="button primary-button full-width-button">送信</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h3 class="footer-heading">炎の味焼肉</h3>
+                <p>仮想京都焼肉通り123番地</p>
+                <p>電話: (075) 1234-5678</p>
+                <p>メール: info@yakuniku-en.com</p>
+            </div>
+            <div class="footer-section">
+                <h3 class="footer-heading">営業時間</h3>
+                <p>月〜金: 17:00 - 23:00</p>
+                <p>土日祝: 12:00 - 15:00, 17:00 - 23:00</p>
+            </div>
+            <div class="footer-section">
+                <h3 class="footer-heading">サイトマップ</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">ホーム</a></li>
+                    <li><a href="menu.html">メニュー</a></li>
+                    <li><a href="about.html">私たちについて</a></li>
+                    <li><a href="contact.html">お問い合わせ</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 仮想炎の味焼肉店. 全ての権利を保有します。</p>
+            <p class="footer-note">このウェブサイトは仮想のデモンストレーションであり、実在する企業を表すものではありません。</p>
+        </div>
+    </footer>
+</body>
+</html>

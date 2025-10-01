@@ -1,0 +1,660 @@
+     @charset "UTF-8";
+     body {
+        font-family: 'Inter', 'Hiragino Sans', 'Meiryo', sans-serif; 
+        margin: 0;
+        padding: 0;
+        background-color: #F8F5F0; 
+        color: #4A2C2A; 
+        line-height: 1.6;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 1.5rem; 
+    }
+
+    .text-center {
+        text-align: center;
+    }
+
+    .mt-large {
+        margin-top: 3rem;
+    }
+
+    .bg-light-brown {
+        background-color: #F0EAD6; 
+    }
+
+    .bg-dark-brown {
+        background-color: #4A2C2A; 
+        color: #F8F5F0; 
+    }
+
+    .rounded-corners {
+        border-radius: 8px;
+    }
+
+    .rounded-corners-top {
+        border-top-left-radius: 8px;
+        border-top-right-radius: 8px;
+    }
+
+    .shadow-effect {
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .responsive-image {
+        max-width: 100%;
+        height: auto;
+        display: block; 
+    }
+
+    .button {
+        display: inline-block;
+        padding: 12px 28px;
+        border-radius: 5px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: background-color 0.3s ease, transform 0.2s ease;
+        cursor: pointer;
+        border: none; 
+    }
+
+    .primary-button {
+        background-color: #A0522D; /* Earthy red/orange */
+        color: white;
+    }
+
+    .primary-button:hover {
+        background-color: #8B4513; 
+        transform: translateY(-2px);
+    }
+
+    .secondary-button {
+        background-color: transparent;
+        color: #A0522D;
+        border: 2px solid #A0522D;
+    }
+
+    .secondary-button:hover {
+        background-color: #A0522D;
+        color: white;
+        transform: translateY(-2px);
+    }
+
+    .full-width-button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .header {
+        background-color: #4A2C2A; 
+        padding: 1rem 0;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .header-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        font-family: 'Georgia', serif; 
+        font-size: 2rem;
+        font-weight: bold;
+        color: #F8F5F0; 
+        text-decoration: none;
+        padding: 5px 10px;
+        border-radius: 5px;
+        transition: background-color 0.3s ease;
+    }
+
+    .logo:hover {
+        background-color: #5C3D3B; 
+    }
+
+    .navbar .nav-links {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        gap: 25px;
+    }
+
+    .navbar .nav-links a {
+        color: #F8F5F0;
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 1.1rem;
+        padding: 5px 0;
+        position: relative;
+        transition: color 0.3s ease;
+    }
+
+    .navbar .nav-links a::after {
+        content: '';
+        position: absolute;
+        width: 0;
+        height: 2px;
+        display: block;
+        margin-top: 5px;
+        right: 0;
+        background: #D2B48C; 
+        transition: width 0.3s ease;
+    }
+
+    .navbar .nav-links a:hover::after {
+        width: 100%;
+        left: 0;
+        background: #D2B48C;
+    }
+
+    .navbar .nav-links a:hover {
+        color: #D2B48C; 
+    }
+
+    .section {
+        padding: 5rem 0; 
+    }
+
+    .section-heading {
+        font-family: 'Georgia', serif;
+        font-size: 2.5rem;
+        color: #A0522D; 
+        text-align: center;
+        margin-bottom: 2.5rem;
+        position: relative;
+    }
+
+    .section-heading::after {
+        content: '';
+        display: block;
+        width: 80px;
+        height: 3px;
+        background-color: #D2B48C; 
+        margin: 15px auto 0;
+    }
+
+    .section-heading-small {
+        font-family: 'Georgia', serif;
+        font-size: 2rem;
+        color: #A0522D; 
+        margin-bottom: 1.5rem;
+    }
+
+    .section-paragraph {
+        font-size: 1.1rem;
+        line-height: 1.8;
+        margin-bottom: 1.5rem;
+        color: #5C3D3B; 
+    }
+
+    .hero-section {
+        background-image: url('../img/kr1.jpg'); 
+        background-size: cover;
+        background-position: center;
+        color: white;
+        text-align: center;
+        position: relative;
+        height: 600px; 
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .hero-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.4); 
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+
+    .hero-content {
+        z-index: 1;
+        max-width: 800px;
+        padding: 20px;
+    }
+
+    .hero-title {
+        font-family: 'Georgia', serif;
+        font-size: 3.8rem;
+        margin-bottom: 1rem;
+        line-height: 1.2;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    }
+
+    .hero-subtitle {
+        font-size: 1.5rem;
+        margin-bottom: 2rem;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+    }
+
+    .intro-section {
+        background-color: #F8F5F0;
+    }
+
+    .intro-grid {
+        display: flex;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .intro-text-content {
+        flex: 1;
+    }
+
+    .intro-image-wrapper {
+        flex: 1;
+        min-width: 300px; 
+    }
+
+    .recommended-menu-section {
+        background-color: #F0EAD6; 
+    }
+
+    .menu-items-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+        margin-top: 2.5rem;
+    }
+
+    .menu-item-card {
+        background-color: white;
+        border-radius: 8px;
+        overflow: hidden;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .menu-item-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .menu-item-card img {
+        width: 100%;
+        height: 200px; 
+        object-fit: cover;
+    }
+
+    .card-content {
+        padding: 1.5rem;
+    }
+
+    .card-title {
+        font-family: 'Georgia', serif;
+        font-size: 1.5rem;
+        color: #A0522D;
+        margin-bottom: 0.5rem;
+    }
+
+    .card-description {
+        font-size: 1rem;
+        color: #5C3D3B;
+        margin-bottom: 1rem;
+    }
+
+    .card-price {
+        font-size: 1.3rem;
+        font-weight: bold;
+        color: #8B4513; 
+    }
+
+    .reservation-cta-section {
+        background-color: #F8F5F0;
+    }
+
+    .page-header {
+        padding: 4rem 0;
+        text-align: center;
+        color: white;
+    }
+
+    .page-title {
+        font-family: 'Georgia', serif;
+        font-size: 3rem;
+        margin: 0;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+    }
+
+    .menu-category-section {
+        padding-top: 3rem;
+        padding-bottom: 3rem;
+    }
+
+    .category-heading {
+        font-family: 'Georgia', serif;
+        font-size: 2rem;
+        color: #A0522D;
+        margin-bottom: 2rem;
+        padding-bottom: 10px;
+        border-bottom: 2px solid #D2B48C;
+        text-align: center; 
+    }
+
+    .about-story-section {
+        background-color: #F8F5F0;
+    }
+
+    .about-grid {
+        display: flex;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .about-image-wrapper {
+        flex: 1;
+        min-width: 300px;
+    }
+
+    .about-text-content {
+        flex: 1;
+    }
+
+    .philosophy-section {
+        background-color: #F0EAD6;
+    }
+
+    .philosophy-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+        margin-top: 2.5rem;
+    }
+
+    .philosophy-card {
+        background-color: white;
+        padding: 2rem;
+        border-radius: 8px;
+        text-align: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .philosophy-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .philosophy-icon {
+        font-size: 3rem;
+        color: #A0522D;
+        margin-bottom: 1rem;
+        display: block;
+    }
+
+    .contact-info-section {
+        background-color: #F8F5F0;
+    }
+
+    .contact-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(450px, 1fr)); 
+        gap: 40px;
+        align-items: flex-start; 
+    }
+
+    .contact-details-card,
+    .reservation-form-card {
+        background-color: white;
+        padding: 2.5rem;
+        border-radius: 8px;
+    }
+
+    .contact-details-card p,
+    .contact-details-card ul {
+        font-size: 1.05rem;
+        margin-bottom: 10px;
+        color: #5C3D3B;
+    }
+
+    .contact-details-card strong {
+        color: #A0522D;
+    }
+
+    .hours-list {
+        list-style: none;
+        padding: 0;
+        margin-top: 10px;
+    }
+
+    .hours-list li {
+        margin-bottom: 5px;
+    }
+
+    .map-placeholder {
+        margin-top: 2rem;
+        overflow: hidden;
+    }
+
+    .reservation-form .form-group {
+        margin-bottom: 1.2rem;
+    }
+
+    .reservation-form label {
+        display: block;
+        font-weight: bold;
+        margin-bottom: 0.5rem;
+        color: #4A2C2A;
+    }
+
+    .reservation-form input[type="text"],
+    .reservation-form input[type="tel"],
+    .reservation-form input[type="email"],
+    .reservation-form input[type="date"],
+    .reservation-form input[type="time"],
+    .reservation-form input[type="number"],
+    .reservation-form textarea {
+        width: calc(100% - 20px); 
+        padding: 10px;
+        border: 1px solid #D2B48C; 
+        border-radius: 5px;
+        font-size: 1rem;
+        color: #4A2C2A;
+        background-color: #F8F5F0;
+        transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .reservation-form input:focus,
+    .reservation-form textarea:focus {
+        border-color: #A0522D; 
+        box-shadow: 0 0 0 3px rgba(160, 82, 45, 0.2);
+        outline: none;
+    }
+
+    .reservation-form textarea {
+        resize: vertical;
+        min-height: 100px;
+    }
+
+    .footer {
+        background-color: #4A2C2A; 
+        color: #F8F5F0; 
+        padding: 3rem 0 1.5rem;
+    }
+
+    .footer-content {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap; 
+        gap: 30px;
+        padding-bottom: 2rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-section {
+        flex: 1;
+        min-width: 200px; 
+    }
+
+    .footer-heading {
+        font-family: 'Georgia', serif;
+        font-size: 1.3rem;
+        margin-bottom: 1rem;
+        color: #D2B48C; 
+    }
+
+    .footer-section p {
+        font-size: 0.95rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .footer-links {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .footer-links li a {
+        color: #F8F5F0;
+        text-decoration: none;
+        font-size: 0.95rem;
+        padding: 3px 0;
+        display: block;
+        transition: color 0.3s ease;
+    }
+
+    .footer-links li a:hover {
+        color: #D2B48C;
+    }
+
+    .footer-bottom {
+        text-align: center;
+        padding-top: 1.5rem;
+        font-size: 0.85rem;
+        color: rgba(255, 255, 255, 0.7);
+    }
+
+    .footer-note {
+        margin-top: 0.5rem;
+    }
+
+    @media (max-width: 768px) {
+        .header-content {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .navbar {
+            width: 100%;
+            margin-top: 1rem;
+        }
+
+        .navbar .nav-links {
+            flex-direction: column;
+            gap: 10px;
+            width: 100%;
+        }
+
+        .navbar .nav-links a {
+            padding: 8px 0;
+            text-align: center;
+            background-color: rgba(255, 255, 255, 0.05);
+            border-radius: 5px;
+        }
+
+        .navbar .nav-links a::after {
+            display: none; 
+        }
+
+        .hero-title {
+            font-size: 2.8rem;
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+        }
+
+        .intro-grid,
+        .about-grid {
+            flex-direction: column;
+        }
+
+        .intro-text-content,
+        .intro-image-wrapper,
+        .about-text-content,
+        .about-image-wrapper {
+            width: 100%; 
+            flex: none;
+        }
+
+        .section-heading {
+            font-size: 2rem;
+        }
+
+        .section-heading-small {
+            font-size: 1.7rem;
+        }
+
+        .menu-items-grid,
+        .philosophy-grid,
+        .contact-grid {
+            grid-template-columns: 1fr; 
+        }
+
+        .contact-details-card,
+        .reservation-form-card {
+            padding: 2rem;
+        }
+
+        .footer-content {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .footer-section {
+            width: 100%;
+            margin-bottom: 20px;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .hero-title {
+            font-size: 2.2rem;
+        }
+
+        .hero-subtitle {
+            font-size: 1rem;
+        }
+
+        .button {
+            padding: 10px 20px;
+            font-size: 0.9rem;
+        }
+
+        .section {
+            padding: 3rem 0;
+        }
+
+        .section-heading {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .card-title {
+            font-size: 1.3rem;
+        }
+
+        .card-price {
+            font-size: 1.1rem;
+        }
+
+        .contact-details-card,
+        .reservation-form-card {
+            padding: 1.5rem;
+        }
+    }
